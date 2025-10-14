@@ -1,0 +1,3 @@
+sudo sed -i 's/^wpa_passphrase=.*/wpa_passphrase=pipass123/' /etc/hostapd/hostapd.conf
+sudo systemctl restart hostapd
+
